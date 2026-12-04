@@ -1,0 +1,398 @@
+{
+	"version": 1,
+	"pages": [
+		{
+			"id": "p1",
+			"name": "Diagrama",
+			"shapes": [
+				{
+					"id": "smx99j0vi8cep",
+					"kind": "table",
+					"w": 220,
+					"title": "usuario",
+					"rows": "id INT PK\nnome VARCHAR(150)\nemail VARCHAR(150)\nsenha VARCHAR(100)",
+					"fill": "#FFFFFF",
+					"stroke": "#2C5282",
+					"head": "#2C5282",
+					"h": 60,
+					"x": -360,
+					"y": -110
+				},
+				{
+					"id": "smx99m52n3j7t",
+					"kind": "table",
+					"w": 220,
+					"title": "animais",
+					"rows": "id INT PK\nnome VARCHAR(100)\nespecie VARCHAR(60)\nraca VARCHAR(80)\nidade INT\nid_tutor INT FK",
+					"fill": "#FFFFFF",
+					"stroke": "#2C5282",
+					"head": "#2C5282",
+					"h": 60,
+					"x": -20,
+					"y": -110
+				},
+				{
+					"id": "smx99pkorralp",
+					"kind": "table",
+					"w": 220,
+					"title": "agendamento",
+					"rows": "id INT PK\ndata_de_agendamento DATE\nhorario_de_agendamento TIME\nmotivo VARCHAR(250)\nstatus VARCHAR(40)\nid_pet INT FK",
+					"fill": "#FFFFFF",
+					"stroke": "#2C5282",
+					"head": "#2C5282",
+					"h": 60,
+					"x": -20,
+					"y": 180
+				},
+				{
+					"id": "smx99vijhkb9p",
+					"kind": "table",
+					"w": 220,
+					"title": "tutor",
+					"rows": "id INT PK\nnome VARCHAR(100)\ncpf VARCHAR(14)\ntelefone VARCHAR(20)\nemail VARCHAR(150)\nendereco VARCHAR(200)",
+					"fill": "#FFFFFF",
+					"stroke": "#2C5282",
+					"head": "#2C5282",
+					"h": 60,
+					"x": -360,
+					"y": 140
+				}
+			],
+			"links": [
+				{
+					"id": "lmx99yao4ziwu",
+					"from": "smx99pkorralp",
+					"fromSide": "top",
+					"start": "many",
+					"end": "one",
+					"dash": false,
+					"to": "smx99m52n3j7t",
+					"toSide": "auto"
+				},
+				{
+					"id": "lmx99z4f3j0s7",
+					"from": "smx99vijhkb9p",
+					"fromSide": "right",
+					"start": "one",
+					"end": "many",
+					"dash": false,
+					"to": "smx99m52n3j7t",
+					"toSide": "auto"
+				}
+			]
+		},
+		{
+			"id": "pmx9a5771ibyi",
+			"name": "fluxograma",
+			"shapes": [
+				{
+					"id": "smx9abq1y0nfn",
+					"kind": "ellipse",
+					"w": 120,
+					"h": 80,
+					"text": "Inicio",
+					"fill": "#53b282",
+					"stroke": "#2D3748",
+					"x": 50,
+					"y": 90
+				},
+				{
+					"id": "smx9ac3ryh7ti",
+					"kind": "rounded",
+					"w": 140,
+					"h": 80,
+					"text": "Digitar login e senha",
+					"fill": "#88c0fb",
+					"stroke": "#2D3748",
+					"x": 40,
+					"y": 220
+				},
+				{
+					"id": "smx9ad4o2zy57",
+					"kind": "triangle",
+					"w": 110,
+					"h": 90,
+					"text": "Credenciais válidas",
+					"fill": "#FFF9C4",
+					"stroke": "#2D3748",
+					"x": 55,
+					"y": 350
+				},
+				{
+					"id": "smx9aem0g7axd",
+					"kind": "rounded",
+					"w": 140,
+					"h": 80,
+					"text": "Exibir erro",
+					"fill": "#d25151",
+					"stroke": "#2D3748",
+					"x": 250,
+					"y": 355
+				},
+				{
+					"id": "smx9agaqvwc1w",
+					"kind": "rounded",
+					"w": 140,
+					"h": 80,
+					"text": "Exibir menu e nome do usuário",
+					"fill": "#88c0fb",
+					"stroke": "#2D3748",
+					"x": 40,
+					"y": 510
+				},
+				{
+					"id": "smx9ajbpepfc4",
+					"kind": "rounded",
+					"w": 140,
+					"h": 80,
+					"text": "Animais:\nCadastrar e editar",
+					"fill": "#88c0fb",
+					"stroke": "#2D3748",
+					"x": 40,
+					"y": 670
+				},
+				{
+					"id": "smx9ajcfaxxa8",
+					"kind": "rounded",
+					"w": 140,
+					"h": 80,
+					"text": "Tutor:\nCadastar, editar.",
+					"fill": "#88c0fb",
+					"stroke": "#2D3748",
+					"x": -170,
+					"y": 670
+				},
+				{
+					"id": "smx9ajj79f6s6",
+					"kind": "rounded",
+					"w": 140,
+					"h": 80,
+					"text": "Agendamentos:\nCadastrar, listar por dia e reagendar",
+					"fill": "#88c0fb",
+					"stroke": "#2D3748",
+					"x": 250,
+					"y": 670
+				},
+				{
+					"id": "smx9am3a04v6y",
+					"kind": "rounded",
+					"w": 140,
+					"h": 80,
+					"text": "Buscar consultas para seu pet",
+					"fill": "#88c0fb",
+					"stroke": "#2D3748",
+					"x": -170,
+					"y": 810
+				},
+				{
+					"id": "smx9aogy21hik",
+					"kind": "triangle",
+					"w": 110,
+					"h": 90,
+					"text": "Deseja marcar consulta",
+					"fill": "#FFF9C4",
+					"stroke": "#2D3748",
+					"x": -155,
+					"y": 950
+				},
+				{
+					"id": "smx9ap6hyvfsi",
+					"kind": "rounded",
+					"w": 140,
+					"h": 80,
+					"text": "Marcar a consulta",
+					"fill": "#88c0fb",
+					"stroke": "#2D3748",
+					"x": -170,
+					"y": 1110
+				},
+				{
+					"id": "smx9arov2uksu",
+					"kind": "rounded",
+					"w": 140,
+					"h": 80,
+					"text": "Vincular a um tutor",
+					"fill": "#88c0fb",
+					"stroke": "#2D3748",
+					"x": 40,
+					"y": 810
+				},
+				{
+					"id": "smx9atji274u7",
+					"kind": "rounded",
+					"w": 140,
+					"h": 80,
+					"text": "Exibir dados do tutor e do pet",
+					"fill": "#88c0fb",
+					"stroke": "#2D3748",
+					"x": 250,
+					"y": 810
+				},
+				{
+					"id": "smx9avh9jpvb3",
+					"kind": "ellipse",
+					"w": 120,
+					"h": 80,
+					"text": "Encerrar sessão",
+					"fill": "#53b282",
+					"stroke": "#2D3748",
+					"x": 130,
+					"y": 1010
+				}
+			],
+			"links": [
+				{
+					"id": "lmx9acux4o0eh",
+					"from": "smx9abq1y0nfn",
+					"fromSide": "bottom",
+					"start": "none",
+					"end": "arrow",
+					"dash": false,
+					"to": "smx9ac3ryh7ti",
+					"toSide": "auto"
+				},
+				{
+					"id": "lmx9aee47wcwy",
+					"from": "smx9ac3ryh7ti",
+					"fromSide": "bottom",
+					"start": "none",
+					"end": "arrow",
+					"dash": false,
+					"to": "smx9ad4o2zy57",
+					"toSide": "auto"
+				},
+				{
+					"id": "lmx9af3xpc7fr",
+					"from": "smx9ad4o2zy57",
+					"fromSide": "right",
+					"start": "none",
+					"end": "arrow",
+					"dash": false,
+					"to": "smx9aem0g7axd",
+					"toSide": "auto",
+					"text": "Não"
+				},
+				{
+					"id": "lmx9agfmnfk2q",
+					"from": "smx9ad4o2zy57",
+					"fromSide": "bottom",
+					"start": "none",
+					"end": "arrow",
+					"dash": false,
+					"to": "smx9agaqvwc1w",
+					"toSide": "auto"
+				},
+				{
+					"id": "lmx9akffqvrss",
+					"from": "smx9agaqvwc1w",
+					"fromSide": "bottom",
+					"start": "none",
+					"end": "arrow",
+					"dash": false,
+					"to": "smx9ajbpepfc4",
+					"toSide": "auto"
+				},
+				{
+					"id": "lmx9akkn2qxng",
+					"from": "smx9agaqvwc1w",
+					"fromSide": "bottom",
+					"start": "none",
+					"end": "arrow",
+					"dash": false,
+					"to": "smx9ajj79f6s6",
+					"toSide": "auto"
+				},
+				{
+					"id": "lmx9ako5c75qi",
+					"from": "smx9agaqvwc1w",
+					"fromSide": "bottom",
+					"start": "none",
+					"end": "arrow",
+					"dash": false,
+					"to": "smx9ajcfaxxa8",
+					"toSide": "auto"
+				},
+				{
+					"id": "lmx9ansb9ybqr",
+					"from": "smx9ajcfaxxa8",
+					"fromSide": "bottom",
+					"start": "none",
+					"end": "arrow",
+					"dash": false,
+					"to": "smx9am3a04v6y",
+					"toSide": "auto"
+				},
+				{
+					"id": "lmx9ap1iepgmm",
+					"from": "smx9am3a04v6y",
+					"fromSide": "bottom",
+					"start": "none",
+					"end": "arrow",
+					"dash": false,
+					"to": "smx9aogy21hik",
+					"toSide": "auto"
+				},
+				{
+					"id": "lmx9apx1c2p5z",
+					"from": "smx9aogy21hik",
+					"fromSide": "bottom",
+					"start": "none",
+					"end": "arrow",
+					"dash": false,
+					"to": "smx9ap6hyvfsi",
+					"toSide": "auto"
+				},
+				{
+					"id": "lmx9atneqmk83",
+					"from": "smx9ajbpepfc4",
+					"fromSide": "bottom",
+					"start": "none",
+					"end": "arrow",
+					"dash": false,
+					"to": "smx9arov2uksu",
+					"toSide": "auto"
+				},
+				{
+					"id": "lmx9auuxw4cvg",
+					"from": "smx9ajj79f6s6",
+					"fromSide": "bottom",
+					"start": "none",
+					"end": "arrow",
+					"dash": false,
+					"to": "smx9atji274u7",
+					"toSide": "auto"
+				},
+				{
+					"id": "lmx9awb0pghd7",
+					"from": "smx9ap6hyvfsi",
+					"fromSide": "right",
+					"start": "none",
+					"end": "arrow",
+					"dash": false,
+					"to": "smx9avh9jpvb3",
+					"toSide": "auto"
+				},
+				{
+					"id": "lmx9awekmj1jn",
+					"from": "smx9arov2uksu",
+					"fromSide": "bottom",
+					"start": "none",
+					"end": "arrow",
+					"dash": false,
+					"to": "smx9avh9jpvb3",
+					"toSide": "auto"
+				},
+				{
+					"id": "lmx9awjior4p6",
+					"from": "smx9atji274u7",
+					"fromSide": "bottom",
+					"start": "none",
+					"end": "arrow",
+					"dash": false,
+					"to": "smx9avh9jpvb3",
+					"toSide": "auto"
+				}
+			]
+		}
+	]
+}
